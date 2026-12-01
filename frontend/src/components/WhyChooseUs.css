@@ -1,0 +1,129 @@
+
+.why-section {
+  padding: 90px 7%;
+  margin-top: 1px;
+  background: #ffffff;
+}
+
+.why-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.why-heading {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.why-eyebrow {
+  margin: 0 0 13px;
+  color: #378153;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.why-heading h2 {
+  margin: 0 0 16px;
+  color: #183527;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 800;
+  letter-spacing: -1.2px;
+}
+
+.why-heading h2 span {
+  color: #d99b28;
+}
+
+.why-heading > p:last-child {
+  margin: 0;
+  color: #738078;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.why-card {
+  position: relative;
+  padding: 30px 25px;
+  overflow: hidden;
+  border: 1px solid #e8eee7;
+  border-radius: 16px;
+  background: #f8faf6;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+  border-color: #cbdcca;
+  box-shadow: 0 14px 30px rgba(24, 53, 39, 0.08);
+}
+
+.why-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 25px;
+  border-radius: 15px;
+  background: #e5f0e4;
+  color: #287447;
+}
+
+.why-number {
+  position: absolute;
+  top: 27px;
+  right: 23px;
+  color: #dce6da;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.why-card h3 {
+  margin: 0 0 12px;
+  color: #1d3d2c;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.why-card > p {
+  margin: 0;
+  color: #707b72;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+@media (max-width: 1050px) {
+  .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .why-section {
+    padding: 60px 20px;
+  }
+
+  .why-heading {
+    margin-bottom: 35px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .why-card {
+    padding: 25px;
+  }
+}

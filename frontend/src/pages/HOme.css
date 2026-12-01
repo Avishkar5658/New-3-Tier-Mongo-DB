@@ -1,0 +1,145 @@
+
+
+ .hero {
+  width: 100%;
+  min-height: calc(100vh - 72px);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+  position: relative;
+}
+
+
+.hero-overlay {
+  min-height: calc(100vh - 72px);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  background: linear-gradient(
+    90deg,
+    rgba(12, 28, 21, 0.82) 0%,
+    rgba(12, 28, 21, 0.65) 45%,
+    rgba(12, 28, 21, 0.12) 100%
+  );
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 900px;
+  text-align: left;
+}
+
+.hero-tagline {
+  color: #e5ad3d;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin: 0 0 25px;
+}
+
+.hero-content h1 {
+  color: #fff;
+  font-size: clamp(44px, 5.5vw, 82px);
+  line-height: 1.12;
+  font-weight: 800;
+  letter-spacing: -2px;
+  margin: 0 0 30px;
+}
+
+.hero-content h1 span {
+  color: #e5ad3d;
+}
+
+.hero-description {
+  max-width: 690px;
+  color: #f0f0ed;
+  font-size: 20px;
+  line-height: 1.7;
+  margin: 0 0 35px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 140px;
+  padding: 17px 27px;
+  border-radius: 9px;
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.primary-button {
+  color: #fff;
+  background: #237443;
+  border: 2px solid #237443;
+}
+
+.primary-button:hover {
+  background: #185d34;
+  border-color: #185d34;
+}
+
+.secondary-button {
+  color: #e5ad3d;
+  border: 2px solid #e5ad3d;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.secondary-button:hover {
+  color: #172b20;
+  background: #e5ad3d;
+}
+
+@media (max-width: 768px) {
+  .hero,
+  .hero-overlay {
+    min-height: calc(100vh - 72px);
+  }
+
+  .hero {
+    background-position: 65% center;
+  }
+
+  .hero-overlay {
+    padding: 65px 25px;
+    background: linear-gradient(
+      90deg,
+      rgba(12, 28, 21, 0.88),
+      rgba(12, 28, 21, 0.5)
+    );
+  }
+
+  .hero-tagline {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(40px, 9vw, 58px);
+    letter-spacing: -1px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .primary-button,
+  .secondary-button {
+    min-width: 120px;
+    padding: 14px 19px;
+    font-size: 15px;
+  }
+}

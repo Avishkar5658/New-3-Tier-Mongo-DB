@@ -1,0 +1,262 @@
+
+.navbar-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 5% 0;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+
+.navbar {
+  width: 100%;
+  min-height: 76px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 10px 20px;
+  border-radius: 50px;
+  background: rgba(42, 42, 42, 0.94);
+  backdrop-filter: blur(10px);
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 27px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.logo-icon {
+  width: 30px;
+  height: 30px;
+  color: #e5ad3d;
+}
+
+.logo-highlight {
+  color: #e5ad3d;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 28px;
+}
+
+.navbar-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.navbar-links a:hover {
+  color: #e5ad3d;
+}
+
+.navbar-links .register-link {
+  padding: 11px 18px;
+  border-radius: 25px;
+  background: #e5ad3d;
+  color: #172b20;
+}
+
+.navbar-links .register-link:hover {
+  background: #f2c86e;
+}
+
+@media (max-width: 900px) {
+  .navbar-wrapper {
+    padding: 0 3%;
+  }
+
+  .navbar {
+    padding: 15px 20px;
+    gap: 16px;
+    border-radius: 25px;
+  }
+
+  .navbar-logo {
+    font-size: 22px;
+  }
+
+  .navbar-links {
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .navbar-links a {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar-wrapper {
+    position: relative;
+    top: auto;
+    padding: 10px;
+    background: #102c21;
+  }
+
+  .navbar {
+    flex-direction: column;
+    border-radius: 18px;
+  }
+
+  .navbar-links {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .navbar-links .logout-link {
+    border: none;
+    background: transparent;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: color 0.25s ease;
+  }
+
+  .navbar-links .logout-link:hover {
+    color: #e5ad3d;
+  }
+}
+
+
+.profile-menu {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.profile-icon-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    border-radius: 50%;
+}
+
+.profile-icon-btn:hover {
+    background: rgba(210, 218, 213, 0.882);
+}
+
+.profile-dropdown {
+    position: absolute;
+    top: 45px;
+    right: 0;
+    width: 230px;
+    background: white;
+    color: #222;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+}
+
+.profile-dropdown h3 {
+    margin: 0 0 10px;
+    font-size: 17px;
+}
+
+.profile-dropdown p {
+    font-size: 13px;
+    margin: 7px 0;
+    color: #666;
+    overflow-wrap: anywhere;
+}
+
+.profile-dropdown hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 14px 0;
+}
+
+.dropdown-logout {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    padding: 9px;
+    border: none;
+    background: transparent;
+    color: #d32f2f;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.profile-menu {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.profile-icon-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    color: inherit;
+}
+
+.profile-icon-btn:hover {
+    background: #f0f0f0;
+}
+
+.profile-dropdown {
+    position: absolute;
+    top: 45px;
+    right: 0;
+    width: 230px;
+    background: white;
+    color: #222;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    z-index: 1000;
+}
+
+.profile-dropdown h3 {
+    margin: 0 0 10px;
+    font-size: 17px;
+}
+
+.profile-dropdown p {
+    font-size: 13px;
+    margin: 7px 0;
+    color: #666;
+    overflow-wrap: anywhere;
+}
+
+.profile-dropdown hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 14px 0;
+}
+
+.dropdown-logout {
+    background: transparent;
+    border: none;
+    color: #d32f2f;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 8px 0;
+}
